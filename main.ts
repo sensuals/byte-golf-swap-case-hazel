@@ -5,7 +5,7 @@ for (const name of existsSync(INPUT) ? readdirSync(INPUT).sort() : []) {
   const path = resolve(join(INPUT, name));
   writeFileSync(path.split('in')
     .join('out'), readFileSync(path)
-    .map((line) => line^32/((line|32)%97<26)));
+    .map((line) => line^32/(25>(222&122-line))));
 }
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
